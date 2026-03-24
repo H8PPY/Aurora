@@ -171,7 +171,7 @@ void Start() {
     ModApi::Instance().InitSkyBase();
 
 	printf("[Aurora] gamePtr: 0x%p\n", (void*)(gv::gamePtr));
-
+    
 	// print static addresses (ones already set in global_variables.cpp, this gets patternscanned and disgarded)
 	printf("[Aurora] internal - lua_loadstringPtr: 0x%p\n", (void*)(gv::lua_loadstringPtr));
 	printf("[Aurora] internal - lua_state: 0x%p\n", (void*)(gv::ICaptureLuaStatePtr));
